@@ -17,6 +17,7 @@ This repository contains the scripts and notebooks required to reproduce the res
 - **`tcr/`** — TCR clonotype conservation analysis: joins scRNA-seq cell states to paired TRA/TRB clonotypes and evaluates conservation across cell states and treatment (pre/post).
 - **`functional_analysis/`** — Functional enrichment analysis of CD4/CD8 populations (R).
 - **`regulon_inference/`** — Regulon / gene regulatory network inference with pySCENIC (`InferGRN.sh`, `InferGRN.ipynb`) and downstream network figures (R).
+- **`review/`** — Additional analyses for the peer review: regulon dynamics and networks along each trajectory branch, independent check with decoupler, contribution of each patient, and validation in the BCC cohort. `16_si_tables.py` runs last; run `13_bcc_branch8_detail.py` with `ALLCELLS=1` after `14a`.
 
 ## Environment and Reproducibility
 Analyses use both **Python** and **R**:
